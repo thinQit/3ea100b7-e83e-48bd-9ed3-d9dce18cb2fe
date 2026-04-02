@@ -1,2 +1,13 @@
-# 3ea100b7-e83e-48bd-9ed3-d9dce18cb2fe
-Generated project: codex
+# Grillz Indian Restaurant
+
+Premium Indian grills, slow-cooked curries, and warm hospitality—served in a modern setting.
+
+## Stack
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS
+- shadcn/ui configuration
+- Framer Motion
+
+## Getting Started
+
